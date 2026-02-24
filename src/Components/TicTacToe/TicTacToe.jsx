@@ -26,6 +26,11 @@ const TicTacToe = () => {
         }
     }
     
+    const won = (winner) => {
+        setLock(true);
+    }
+    
+    
     return (
         <div className='container'>
             <h1 className='title'>Tic Tac Toe</h1>
