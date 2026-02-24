@@ -13,7 +13,11 @@
     justify-content: center;
     align-items: center;
 }
-
+.title img {
+    width: 80px;
+    height: 80px;
+    margin-left: 20px;
+}
 .reset {
     width: 250px;
     height: 80px; /* 100px is a bit tall */
