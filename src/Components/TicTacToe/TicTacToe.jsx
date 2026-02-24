@@ -40,7 +40,16 @@ const TicTacToe = () => {
         }
         checkWinner();
     }
-    
+    const reset = () => {
+        setCount(0);
+        setLock(false);
+        data =["","","","","","","","",""];
+        titleRef.current.innerHTML = "Tic Tac Toe";
+        let boxes = document.getElementsByClassName("boxes");
+        for(let i=0;i<boxes.length;i++){
+            boxes[i].innerHTML="";
+        }
+    }
     const checkWinner = () => {
         if(data[0]===data[1] && data[1]===data[2] && data[0]!==""){
             won(data[0]);
